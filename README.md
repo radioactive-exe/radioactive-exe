@@ -35,7 +35,7 @@
 
     </td>
     <td width="55%" height="37.5%">
-      <img align="right" src="https://github-stats-extended.vercel.app/api?username=radioactive-exe&show=reviews%2Cprs_merged%2Cprs_commented%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=aura&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&exclude_repo=github-readme-streak-stats,github-readme-stats-extended&contribs_include_own_repos=true&count_private=true&bg_color=00000000&hide_border=true&rank_icon=default" alt="Stats graph"  />
+      <img align="right" src="https://github-stats-extended-frontend-roan-pi.vercel.app/api?username=radioactive-exe&show=reviews%2Cprs_merged%2Cprs_commented%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=aura&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&exclude_repo=github-readme-streak-stats,github-readme-stats-extended&contribs_include_own_repos=true&count_private=true&bg_color=00000000&hide_border=true&rank_icon=default" alt="Stats graph"  />
     </td>
   </tr>
   <tr></tr>
