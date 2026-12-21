@@ -22,9 +22,9 @@
       
   A developer, graphic designer, student, and confused man trying to become a Jack of All Trades.
   
-  🧪 Creator of [Smorgasboard](https://smorgasboard.irradiated.app)
+  🧪 Creator of [Smorgasboard](https://smorgasboard.irradiated.app) <sub><sub><img height="20" src="https://smorgasboard.irradiated.dev/assets/meta/favicon.ico" alt="Smorgasboard Favicon"/></sub></sub>
   
-  🧪 Brand designer for [Macro Deck](https://macro-deck.app)
+  🧪 Brand designer for [Macro Deck](https://macro-deck.app) <sub><sub><img height="20" src="https://assets.macro-deck.app/branding/Macro%20Deck%20Foreground.png"/></sub></sub>
 
   ---
   - 🔭 &nbsp;I'm currently working on **finishing my degree, but dev-wise, Web Apps are my current focus. Hoping to continue growing [Smorgasboard](https://smorgasboard.irradiated.dev)**.  
